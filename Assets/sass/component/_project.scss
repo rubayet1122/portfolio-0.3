@@ -1,0 +1,106 @@
+// ** Project Sction CSS Start ** //
+.project-section {
+    padding-top: 80px;
+    padding-bottom: 60px;
+
+    .project-title {
+        h1 {
+            font-family: $bebas-font;
+            color: #ffffff;
+            font-size: 76px;
+        }
+
+        p {
+            max-width: 600px;
+            font-family: $manrope-font;
+            font-size: 18px;
+            color: #C7C7C7;
+        }
+    }
+
+    .project {
+        padding-top: 20px;
+        .project-text {
+            h3 {
+                font-size: 32px;
+                font-family: $manrope-font;
+                color: #fff;
+                max-width: 576px;
+                padding-bottom: 20px;
+            }
+
+            p {
+                font-family: $manrope-font;
+                color: #fff;
+                max-width: 576px;
+            }
+
+            .project-info {
+                max-width: 576px;
+
+                .info {
+                    display: flex;
+                    justify-content: space-between;
+                    border-bottom: 1px solid white;
+
+                    a {
+                        text-decoration: none;
+                        color: #fff;
+                        font-family: $manrope-font;
+                        font-size: 16px;
+                        font-weight: 300;
+                        padding: 20px 0 20px 0;
+                    }
+                }
+            }
+
+            .project-btn {
+                padding-top: 20px;
+                display: flex;
+                align-items: center;
+                gap: 20px;
+
+                a {
+                    text-decoration: none;
+                    color: #D3E97A;
+                    font-size: 16px;
+                    font-family: $manrope-font;
+                    font-weight: bold;
+                    border-bottom: 2px solid #D3E97A;
+                    i{
+                        margin-left: 10px;
+                    }
+                }
+            }
+        }
+
+        .project-img {
+            img {
+                background: #1A1A1A;
+                padding: 80px 40px;
+                border-radius: 10px;
+            }
+        }
+    }
+}
+
+@media (max-width:376px){
+    .project-section{
+        .project-title{
+            h1{
+                font-size: 43px;
+            }
+        }
+        .project{
+            .project-text{
+                h3{
+                    font-size: 24px;
+                    padding-top: 10px;
+                }
+                p{
+                    font-size: 16px;
+                }
+            }
+        }
+    }
+}

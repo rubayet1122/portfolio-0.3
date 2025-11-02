@@ -1,0 +1,81 @@
+.banner-section {
+    padding-top: 120px;
+    padding-bottom: 80px;
+    .banner-text {
+        h1 {
+            font-family: $bebas-font;
+            font-size: 101px;
+            color: #ffffff;
+        }
+
+        p {
+            font-family: $manrope-font;
+            font-size: 18px;
+            color: #C7C7C7;
+            max-width: 545px;
+        }
+
+        .banner-btn {
+            padding-top: 20px;
+
+            .contact-btn {
+                display: flex;
+                align-items: center;
+                gap: 20px;
+
+                a {
+                    text-decoration: none;
+                    font-family: $manrope-font;
+                    font-size: 16px;
+                    font-weight: bold;
+                    color: #0A0A0A;
+                    background: #D3E97A;
+                    padding: 10px 20px;
+                    border-radius: 20px;
+                }
+
+                .banner-icon {
+                    gap: 20px;
+                    display: flex;
+
+                    .link {
+                        background: #222222;
+                        padding: 15px;
+                        border-radius: 50%;
+
+                        i {
+                            color: #D3E97A;
+                            background: none;
+                            font-size: 18px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .banner-img {
+        img {
+            background: #C7C7C7;
+            border-radius: 16px;
+            padding-top: 20px;
+        }
+    }
+
+}
+
+@media (max-width:375px){
+    .banner-section{
+        .banner-text{
+            h1{
+                font-size: 57px;
+            }
+            p{
+                font-size: 16px;
+            }
+            .banner-btn{
+                padding-bottom: 30px;
+            }
+        }
+    }
+}

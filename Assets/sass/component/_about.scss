@@ -1,0 +1,66 @@
+// ** About Section CSS Start ** //
+.about-section{
+    padding-top: 120px;
+    padding-bottom: 300px;
+    .about-title{
+        font-family: $bebas-font;
+        font-size: 101px;
+        color: #D9D9D9;
+    }
+    .about-text{
+        h3{
+            font-family: $manrope-font;
+            font-size: 32px;
+            color: #fff;
+            font-weight: 200;
+            line-height: 140%;
+        }
+        p{
+            font-size: 18px;
+            font-family: $manrope-font;
+            color: #C7C7C7;
+            max-width: 704px;
+            line-height: 150%;
+            padding-top: 20px;
+        }
+        .about-btn{
+            padding-top: 50px;
+            a{
+                text-decoration: none;
+                color: #D3E97A;
+                font-size: 16px;
+                font-weight: bold;
+                font-family: $manrope-font;
+                border-bottom: 1px solid #D3E97A;
+            }
+        }
+    }
+    .about-img{
+        display: none;
+    }
+}
+
+@media (max-width:375px){
+    .about-section{
+        padding-top: 60px;
+        padding-bottom: 30px;
+        .about-title{
+            font-size: 42px;
+        }
+        .about-text{
+            h3{
+                font-size: 18px;
+            }
+            p{
+                display: none;
+            }
+            .about-btn{
+                padding-top: 20px;
+            }
+        }
+        .about-img{
+            display: block;
+            padding-top: 50px;
+        }
+    }
+}

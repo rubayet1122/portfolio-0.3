@@ -1,0 +1,109 @@
+// ** Header Section CSS Start ** //
+.header-section {
+    .navbar {
+        .navbar-brand {
+            font-size: 32px;
+            font-family: $bebas-font;
+            color: #C7C7C7;
+        }
+
+        .navbar-toggler {
+            .navbar-toggler-icon {
+                background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%283, 255, 255, 100' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+                font-size: 24px;
+            }
+        }
+
+        .offcanvas {
+
+            .offcanvas-header {
+                .offcanvas-title {
+                    color: #ffffff;
+                    font-family: $bebas-font;
+                    font-size: 40px;
+                }
+            }
+
+            .offcanvas-body {
+                padding: 0;
+            }
+        }
+
+        .navbar-nav {
+            .nav-item {
+                margin: 0 15px;
+
+                .nav-link {
+                    color: #C7C7C7;
+                    font-family: $manrope-font;
+                    font-size: 16px;
+                    line-height: 24px;
+                }
+            }
+        }
+
+        .banner-btn {
+            display: none;
+        }
+    }
+}
+
+@media (max-width:375px) {
+    .header-section {
+        .navbar {
+            .navbar-brand {
+                font-size: 28px;
+            }
+
+            .navbar-nav {
+                .nav-item {
+                    .nav-link {
+                        font-size: 20px;
+                        padding-top: 20px;
+                        border-bottom: 1px solid #C7C7C7;
+                    }
+                }
+            }
+
+            .banner-btn {
+                display: flex;
+                margin-top: 30px;
+                margin-left: 25px;
+
+                .contact-btn {
+                    display: flex;
+                    align-items: center;
+                    gap: 20px;
+
+                    a {
+                        text-decoration: none;
+                        font-family: $manrope-font;
+                        font-size: 16px;
+                        font-weight: bold;
+                        color: #0A0A0A;
+                        background: #D3E97A;
+                        padding: 10px 20px;
+                        border-radius: 20px;
+                    }
+
+                    .banner-icon {
+                        gap: 20px;
+                        display: flex;
+
+                        .link {
+                            background: #222222;
+                            padding: 15px;
+                            border-radius: 50%;
+
+                            i {
+                                color: #D3E97A;
+                                background: none;
+                                font-size: 18px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
